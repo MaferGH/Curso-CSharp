@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/bin/Debug/net10.0/02-Listas
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/bin/Debug/net10.0/02-Listas.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/bin/Debug/net10.0/02-Listas.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/bin/Debug/net10.0/02-Listas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/bin/Debug/net10.0/02-Listas.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/refint/02-Listas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/02-Listas.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Listas/02-Listas/obj/Debug/net10.0/ref/02-Listas.dll

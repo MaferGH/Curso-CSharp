@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/bin/Debug/net10.0/03-Cadenas
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/bin/Debug/net10.0/03-Cadenas.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/bin/Debug/net10.0/03-Cadenas.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/bin/Debug/net10.0/03-Cadenas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/bin/Debug/net10.0/03-Cadenas.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/refint/03-Cadenas.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/03-Cadenas.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Cadenas/03-Cadenas/obj/Debug/net10.0/ref/03-Cadenas.dll

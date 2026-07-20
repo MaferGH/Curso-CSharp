@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/bin/Debug/net10.0/01-Arreglos
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/bin/Debug/net10.0/01-Arreglos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/bin/Debug/net10.0/01-Arreglos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/bin/Debug/net10.0/01-Arreglos.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/bin/Debug/net10.0/01-Arreglos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/refint/01-Arreglos.dll
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/01-Arreglos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/02-DatosOrganizados/Arreglos/01-Arreglos/obj/Debug/net10.0/ref/01-Arreglos.dll
