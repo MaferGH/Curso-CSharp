@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/bin/Debug/net10.0/Ejercicio
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/bin/Debug/net10.0/Ejercicio.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/bin/Debug/net10.0/Ejercicio.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/bin/Debug/net10.0/Ejercicio.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/bin/Debug/net10.0/Ejercicio.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/refint/Ejercicio.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/Ejercicio.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/Ejercicio/obj/Debug/net10.0/ref/Ejercicio.dll

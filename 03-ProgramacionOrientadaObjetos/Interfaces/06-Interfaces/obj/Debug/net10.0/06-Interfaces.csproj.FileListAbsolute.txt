@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/bin/Debug/net10.0/06-Interfaces
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/bin/Debug/net10.0/06-Interfaces.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/bin/Debug/net10.0/06-Interfaces.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/bin/Debug/net10.0/06-Interfaces.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/bin/Debug/net10.0/06-Interfaces.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/refint/06-Interfaces.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/06-Interfaces.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Interfaces/06-Interfaces/obj/Debug/net10.0/ref/06-Interfaces.dll

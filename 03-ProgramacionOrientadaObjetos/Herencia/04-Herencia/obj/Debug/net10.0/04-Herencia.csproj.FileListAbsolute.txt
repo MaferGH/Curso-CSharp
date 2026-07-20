@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/bin/Debug/net10.0/04-Herencia
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/bin/Debug/net10.0/04-Herencia.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/bin/Debug/net10.0/04-Herencia.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/bin/Debug/net10.0/04-Herencia.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/bin/Debug/net10.0/04-Herencia.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/refint/04-Herencia.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/04-Herencia.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Herencia/04-Herencia/obj/Debug/net10.0/ref/04-Herencia.dll

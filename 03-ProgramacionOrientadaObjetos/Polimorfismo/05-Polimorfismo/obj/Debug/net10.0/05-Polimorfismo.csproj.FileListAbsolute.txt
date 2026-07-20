@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/bin/Debug/net10.0/05-Polimorfismo
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/bin/Debug/net10.0/05-Polimorfismo.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/bin/Debug/net10.0/05-Polimorfismo.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/bin/Debug/net10.0/05-Polimorfismo.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/bin/Debug/net10.0/05-Polimorfismo.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/refint/05-Polimorfismo.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/05-Polimorfismo.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Polimorfismo/05-Polimorfismo/obj/Debug/net10.0/ref/05-Polimorfismo.dll

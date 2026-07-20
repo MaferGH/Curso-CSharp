@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/bin/Debug/net10.0/01-ClasesYObjetos
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/bin/Debug/net10.0/01-ClasesYObjetos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/bin/Debug/net10.0/01-ClasesYObjetos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/bin/Debug/net10.0/01-ClasesYObjetos.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/bin/Debug/net10.0/01-ClasesYObjetos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/refint/01-ClasesYObjetos.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/01-ClasesYObjetos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/ClasesYObjetos/01-ClasesYObjetos/obj/Debug/net10.0/ref/01-ClasesYObjetos.dll

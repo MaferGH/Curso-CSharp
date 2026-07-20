@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/bin/Debug/net10.0/02-Constructores
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/bin/Debug/net10.0/02-Constructores.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/bin/Debug/net10.0/02-Constructores.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/bin/Debug/net10.0/02-Constructores.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/bin/Debug/net10.0/02-Constructores.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/refint/02-Constructores.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/02-Constructores.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Constructores/02-Constructores/obj/Debug/net10.0/ref/02-Constructores.dll

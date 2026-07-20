@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/bin/Debug/net10.0/03-Encapsulacion
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/bin/Debug/net10.0/03-Encapsulacion.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/bin/Debug/net10.0/03-Encapsulacion.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/bin/Debug/net10.0/03-Encapsulacion.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/bin/Debug/net10.0/03-Encapsulacion.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/refint/03-Encapsulacion.dll
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.pdb
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/03-Encapsulacion.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/03-ProgramacionOrientadaObjetos/Encapsulacion/03-Encapsulacion/obj/Debug/net10.0/ref/03-Encapsulacion.dll
