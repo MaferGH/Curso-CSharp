@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/bin/Debug/net10.0/01-Excepciones
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/bin/Debug/net10.0/01-Excepciones.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/bin/Debug/net10.0/01-Excepciones.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/bin/Debug/net10.0/01-Excepciones.dll
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/bin/Debug/net10.0/01-Excepciones.pdb
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.dll
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/refint/01-Excepciones.dll
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.pdb
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/01-Excepciones.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/04-ProgramasRobustos/Excepciones/01-Excepciones/obj/Debug/net10.0/ref/01-Excepciones.dll
