@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/bin/Debug/net10.0/01-VariablesYTipos
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/bin/Debug/net10.0/01-VariablesYTipos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/bin/Debug/net10.0/01-VariablesYTipos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/bin/Debug/net10.0/01-VariablesYTipos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/bin/Debug/net10.0/01-VariablesYTipos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/refint/01-VariablesYTipos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/01-VariablesYTipos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/01-VariablesYTipos/obj/Debug/net10.0/ref/01-VariablesYTipos.dll

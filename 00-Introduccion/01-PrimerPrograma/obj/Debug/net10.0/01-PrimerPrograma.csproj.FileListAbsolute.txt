@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/bin/Debug/net10.0/01-PrimerPrograma
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/bin/Debug/net10.0/01-PrimerPrograma.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/bin/Debug/net10.0/01-PrimerPrograma.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/bin/Debug/net10.0/01-PrimerPrograma.dll
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/bin/Debug/net10.0/01-PrimerPrograma.pdb
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.dll
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/refint/01-PrimerPrograma.dll
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.pdb
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/01-PrimerPrograma.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/00-Introduccion/01-PrimerPrograma/obj/Debug/net10.0/ref/01-PrimerPrograma.dll

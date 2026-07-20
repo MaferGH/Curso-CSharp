@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/bin/Debug/net10.0/05-Ciclos
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/bin/Debug/net10.0/05-Ciclos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/bin/Debug/net10.0/05-Ciclos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/bin/Debug/net10.0/05-Ciclos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/bin/Debug/net10.0/05-Ciclos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/refint/05-Ciclos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/05-Ciclos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Ciclos/05-Ciclos/obj/Debug/net10.0/ref/05-Ciclos.dll

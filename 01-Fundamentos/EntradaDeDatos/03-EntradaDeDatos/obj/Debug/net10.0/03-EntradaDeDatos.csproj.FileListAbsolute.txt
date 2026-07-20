@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/bin/Debug/net10.0/03-EntradaDeDatos
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/bin/Debug/net10.0/03-EntradaDeDatos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/bin/Debug/net10.0/03-EntradaDeDatos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/bin/Debug/net10.0/03-EntradaDeDatos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/bin/Debug/net10.0/03-EntradaDeDatos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/refint/03-EntradaDeDatos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/03-EntradaDeDatos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/03-EntradaDeDatos/obj/Debug/net10.0/ref/03-EntradaDeDatos.dll

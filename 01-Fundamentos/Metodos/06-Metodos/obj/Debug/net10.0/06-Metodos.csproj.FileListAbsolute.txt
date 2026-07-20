@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/bin/Debug/net10.0/06-Metodos
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/bin/Debug/net10.0/06-Metodos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/bin/Debug/net10.0/06-Metodos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/bin/Debug/net10.0/06-Metodos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/bin/Debug/net10.0/06-Metodos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/refint/06-Metodos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/06-Metodos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Metodos/06-Metodos/obj/Debug/net10.0/ref/06-Metodos.dll

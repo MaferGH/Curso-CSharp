@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/bin/Debug/net10.0/04-Condicionales
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/bin/Debug/net10.0/04-Condicionales.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/bin/Debug/net10.0/04-Condicionales.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/bin/Debug/net10.0/04-Condicionales.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/bin/Debug/net10.0/04-Condicionales.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/refint/04-Condicionales.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/04-Condicionales.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/Condicionales/04-Condicionales/obj/Debug/net10.0/ref/04-Condicionales.dll

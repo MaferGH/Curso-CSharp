@@ -1,0 +1,14 @@
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/bin/Debug/net10.0/02-OperadoresYCalculos
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/bin/Debug/net10.0/02-OperadoresYCalculos.deps.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/bin/Debug/net10.0/02-OperadoresYCalculos.runtimeconfig.json
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/bin/Debug/net10.0/02-OperadoresYCalculos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/bin/Debug/net10.0/02-OperadoresYCalculos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.AssemblyInfoInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.AssemblyInfo.cs
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.csproj.CoreCompileInputs.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/refint/02-OperadoresYCalculos.dll
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.pdb
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/02-OperadoresYCalculos.genruntimeconfig.cache
+/Users/fernandagarcia/Desktop/Curso C#/01-Fundamentos/02-OperadoresYCalculos/obj/Debug/net10.0/ref/02-OperadoresYCalculos.dll
